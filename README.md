@@ -24,6 +24,12 @@ progress. More ToF example projects may follow.
 | 6 | [A spirit level](examples/06_imu_level/) | BNO086 | Tilt from gravity alone — no calibration, no quaternion. Checked against a tape at three known angles: the scale is honest to 0.13%, the zero is 0.61° off, and the sensor's own \|g\| says why |
 | 7 | [Orientation in space](examples/07_imu_orientation/) | BNO086 | The quaternion, and the two ways it lies while looking healthy: a heading the chip admits could be 180° out, and Euler angles that fall apart at vertical. Checked against a right angle: 90.65° and 89.82° |
 | 8 | [A pedometer](examples/08_imu_pedometer/) | BNO086 | Counting footfalls from acceleration, checked with feet over four walks. Carried in a hand the steps vanish entirely; and no fixed threshold works at every walking speed — the settings exact on a slow walk count 42 for 30 on a brisk one |
+| 9 | [The depth map on a phone](examples/09_tof_android/) | VL53L8CH, VL53L7CH, VL53L5CX | Example project 4 on Android, in one Kotlin file: list the boards on the phone's USB port, show the 8×8 map live, record it into a dataset file. Run on a phone against a tape with all three sensors |
+| 10 | [The sensors on ROS 2](examples/10_ros2/) | HC-SR04, VL53L8CH, BNO086 | Example projects 1, 4 and 6 as subscribers of the `depz_sensors` node's topics: the averaged distance, the depth map, the tilt — and a recording with `ros2 bag`. Tested on recorded sessions on ROS 2 Jazzy and Lyrical; not yet run against a tape |
+
+Example projects 1 to 8 are Python on a laptop, and the rest of this page is about them. Projects 9
+and 10 take the same boards elsewhere — onto an Android phone and into ROS 2 — and each has its
+own install steps in its README.
 
 ## The hardware
 

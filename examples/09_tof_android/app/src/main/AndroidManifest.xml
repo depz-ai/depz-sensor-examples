@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- No permission and no USB entry here: the SDK's own manifest declares the USB host
+         feature, and access to a board is granted by the user in a system dialog. -->
+    <application android:label="DEPZ ToF depth map" android:allowBackup="false">
+        <activity android:name=".TofDepthMapActivity" android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

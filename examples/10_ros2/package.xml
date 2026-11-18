@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>depz_sensor_examples</name>
+  <version>1.0.0</version>
+  <description>Example projects for the DEPZ USB sensors on ROS 2: an ultrasonic ruler, an 8x8 depth map and a spirit level, each reading the topics of the depz_sensors node.</description>
+  <maintainer email="support@depz.ai">DEPZ</maintainer>
+  <license>MIT</license>
+  <url type="website">https://depz.ai/developers/sensors/example-projects</url>
+  <url type="repository">https://github.com/depz-ai/depz-sensor-examples</url>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>depz_sensors</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+
+  <test_depend>ament_cmake_flake8</test_depend>
+  <test_depend>ament_cmake_lint_cmake</test_depend>
+  <test_depend>ament_cmake_pep257</test_depend>
+  <test_depend>ament_cmake_xmllint</test_depend>
+  <test_depend>ament_lint_auto</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
