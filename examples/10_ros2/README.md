@@ -13,7 +13,7 @@ Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-senso
 - **Runs on:** ROS 2 Jazzy (Ubuntu 24.04) and ROS 2 Lyrical (Ubuntu 26.04)
 - **What you get:** how a ROS program reads a DEPZ sensor — the QoS to subscribe with, `+inf` and `NaN` in a distance, the floats inside a depth image, the covariance that says "not measured yet".
 
-**Status:** the three programs are built and tested on both ROS distributions against recorded sessions of the three boards, where they print exactly what the recordings hold. They have not been run with a live board against a tape measure yet; the numbers to expect are the ones example projects 1, 4 and 6 measured.
+**Status:** run on 2026-11-18 on ROS 2 Jazzy with live boards, the node built from the public SDK repository's 1.0.0 as the quick start below says, against a tape. The ruler: 0.487 m for a wall 0.492 m away (22 °C), spread under 1 mm. The depth map: centre 2×2 0.517 m for a wall 0.515 m away, 64 usable zones of 64; a hand over the top or the left of the field turned up in the top rows or the left columns — the map is as seen from behind the sensor. The level: 1.45° lying flat, and 20.6° between flat and the board on a ruler raised by 101.5 mm over 282 mm, which is 21.1° by the tape — within what a tape read at the ruler's edges can tell (about ±0.3°). On Lyrical the three programs are built and tested on recorded sessions of the same boards.
 
 ## Quick start
 
