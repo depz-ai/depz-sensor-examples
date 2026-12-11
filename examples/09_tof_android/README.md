@@ -2,7 +2,7 @@
 
 The depth map of [example project 4](../04_tof_depth_map/) with the laptop taken away: the board hangs on the phone's USB port, and one Kotlin file lists the attached DEPZ boards, shows the 64 distances live and records them into a dataset file.
 
-Hardware used: [ToF VL53L8CH USB](https://depz.ai/product/tof-sensor-vl53l8ch-usb), [ToF VL53L8CX USB](https://depz.ai/product/tof-sensor-vl53l8cx-usb), [ToF VL53L7CH USB](https://depz.ai/product/tof-sensor-vl53l7ch-usb) or [ToF VL53L5CX USB](https://depz.ai/product/tof-sensor-vl53l5cx-usb), and an Android phone or board computer with a USB host port — a phone needs an OTG adapter (USB-C to USB-A).
+Hardware used: [ToF VL53L8CH USB](https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware), [ToF VL53L8CX USB](https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware), [ToF VL53L7CH USB](https://depz.ai/product/tof-sensor-vl53l7ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware) or [ToF VL53L5CX USB](https://depz.ai/product/tof-sensor-vl53l5cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware), and an Android phone or board computer with a USB host port — a phone needs an OTG adapter (USB-C to USB-A).
 
 - **Sensor:** VL53L5CX / VL53L7CH / VL53L8CH / VL53L8CX time-of-flight matrix — the app streams the first of them it finds
 - **Runs on:** Android 12 or newer
@@ -80,7 +80,7 @@ The file is a `.depzdata` dataset, the same format the desktop SDKs write. The a
 adb exec-out run-as ai.depz.examples.tof cat files/tof-20261113-101500.depzdata > tof-20261113-101500.depzdata
 ```
 
-Open it in the web viewer — [sensor-viewer.depz.ai](https://sensor-viewer.depz.ai) — or read it with the Python SDK of this repository's other projects:
+Open it in the web viewer — [sensor-viewer.depz.ai](https://sensor-viewer.depz.ai/?utm_source=github&utm_medium=readme&utm_campaign=sensor-viewer&utm_content=09-tof-android-viewer) — or read it with the Python SDK of this repository's other projects:
 
 ```python
 from depz_sensor_sdk import DatasetReader

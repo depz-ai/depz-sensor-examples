@@ -1,13 +1,13 @@
 # Building a parking sensor. Can DEPZ HC-SR04 USB answer in time?
 
 > **Full article — the physics, the measured numbers, interactive demos:**
-> https://depz.ai/developers/sensors/example-projects/sr04-parking
+> [depz.ai/developers/sensors/example-projects/sr04-parking](https://depz.ai/developers/sensors/example-projects/sr04-parking?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=02-sr04-parking-page)
 
 An HC-SR04 as a parking sensor: zones, a beep that quickens, and the measured price of answering now — one 20 ms frame, 10 cm at 2.5 m/s.
 
 ![The DEPZ HC-SR04 USB mounted on a car's rear bumper, a concrete wall a hand-width away, chalk marks on the floor](https://depz.ai/examples/sensors-02-bumper.jpg)
 
-Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb).
+Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=02-sr04-parking-hardware).
 
 ## Quick start
 
@@ -77,6 +77,6 @@ With no flags it works in the terminal: an approach bar, the zone, and a beep th
 
 ## The full write-up
 
-This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Building a parking sensor. Can DEPZ HC-SR04 USB answer in time?](https://depz.ai/developers/sensors/example-projects/sr04-parking)**.
+This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Building a parking sensor. Can DEPZ HC-SR04 USB answer in time?](https://depz.ai/developers/sensors/example-projects/sr04-parking?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=02-sr04-parking-article)**.
 
 The complete program: [`sr04_parking.py`](./sr04_parking.py).

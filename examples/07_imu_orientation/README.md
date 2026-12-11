@@ -1,7 +1,7 @@
 # Get reliable orientation from the BNO086 in Python
 
 > **Full article — the physics, the measured numbers, interactive demos:**
-> https://depz.ai/developers/sensors/example-projects/imu-orientation
+> [depz.ai/developers/sensors/example-projects/imu-orientation](https://depz.ai/developers/sensors/example-projects/imu-orientation?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=07-imu-orientation-page)
 
 Rotation vector vs game vector, the one calibration motion that actually works, and why a vertical board breaks Euler angles but not quaternions.
 
@@ -9,7 +9,7 @@ Rotation vector vs game vector, the one calibration motion that actually works, 
 
 *What the project shows when you run it. The green box is the board: pale side with a chip is the component side, the grey block is the USB connector. Turn the real one and this one follows.*
 
-Hardware used: [IMU BNO086 USB](https://depz.ai/product/imu-sensor-bno086-usb).
+Hardware used: [IMU BNO086 USB](https://depz.ai/product/imu-sensor-bno086-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=07-imu-orientation-hardware).
 
 **Sensor:** BNO086 IMU. **What you get:** the full orientation of the board — and the two ways that number lies to you without ever looking broken.
 
@@ -28,6 +28,6 @@ In the window: **G** swaps between the two vectors, **T** tares (calls the curre
 
 ## The full write-up
 
-This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Get reliable orientation from the BNO086 in Python](https://depz.ai/developers/sensors/example-projects/imu-orientation)**.
+This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Get reliable orientation from the BNO086 in Python](https://depz.ai/developers/sensors/example-projects/imu-orientation?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=07-imu-orientation-article)**.
 
 The complete program: [`imu_orientation.py`](./imu_orientation.py).

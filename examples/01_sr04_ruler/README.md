@@ -1,13 +1,13 @@
 # Building an ultrasonic ruler. How accurate is DEPZ HC-SR04 USB?
 
 > **Full article — the physics, the measured numbers, interactive demos:**
-> https://depz.ai/developers/sensors/example-projects/sr04-ruler
+> [depz.ai/developers/sensors/example-projects/sr04-ruler](https://depz.ai/developers/sensors/example-projects/sr04-ruler?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=01-sr04-ruler-page)
 
 An HC-SR04 over USB against a tape measure: how far one reading is off, how many readings fix it, and what no averaging can fix.
 
 ![On the bench: the DEPZ HC-SR04 USB between a tape measure, a steel ruler and a calliper, with a sketch of the readings](https://depz.ai/examples/sensors-01-bench.jpg)
 
-Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb).
+Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=01-sr04-ruler-hardware).
 
 ## Quick start
 
@@ -83,6 +83,6 @@ The window plots the raw readings as a pale comb and the answer — the last 20 
 
 ## The full write-up
 
-This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Building an ultrasonic ruler. How accurate is DEPZ HC-SR04 USB?](https://depz.ai/developers/sensors/example-projects/sr04-ruler)**.
+This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Building an ultrasonic ruler. How accurate is DEPZ HC-SR04 USB?](https://depz.ai/developers/sensors/example-projects/sr04-ruler?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=01-sr04-ruler-article)**.
 
 The complete program: [`sr04_ruler.py`](./sr04_ruler.py).

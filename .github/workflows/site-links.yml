@@ -1,0 +1,13 @@
+name: Links to depz.ai
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  site-links:
+    name: Links to depz.ai carry utm tags
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ci/check_site_links.py

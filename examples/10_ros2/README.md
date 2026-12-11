@@ -2,7 +2,7 @@
 
 Three of this repository's example projects with ROS 2 in the middle: the `depz_sensors` node owns the boards and publishes standard `sensor_msgs`, and each program here is one Python file that subscribes to a topic and prints a number you can check.
 
-Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb), [ToF VL53L8CH USB](https://depz.ai/product/tof-sensor-vl53l8ch-usb) or [ToF VL53L8CX USB](https://depz.ai/product/tof-sensor-vl53l8cx-usb), [IMU BNO086 USB](https://depz.ai/product/imu-sensor-bno086-usb) — any one of them is enough for its own program.
+Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware), [ToF VL53L8CH USB](https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware) or [ToF VL53L8CX USB](https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware), [IMU BNO086 USB](https://depz.ai/product/imu-sensor-bno086-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware) — any one of them is enough for its own program.
 
 | Program | Topic | Sensor | What it prints |
 |---|---|---|---|

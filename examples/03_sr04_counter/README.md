@@ -1,7 +1,7 @@
 # Count doorway crossings with an ultrasonic sensor
 
 > **Full article — the physics, the measured numbers, interactive demos:**
-> https://depz.ai/developers/sensors/example-projects/sr04-counter
+> [depz.ai/developers/sensors/example-projects/sr04-counter](https://depz.ai/developers/sensors/example-projects/sr04-counter?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=03-sr04-counter-page)
 
 A crossing counter from one HC-SR04: two thresholds, a 300 ms release backed by measured gap statistics — and the honest limits of a single 50° cone.
 
@@ -9,7 +9,7 @@ A crossing counter from one HC-SR04: two thresholds, a 300 ms release backed by 
 
 *Twenty seconds at 50 readings per second. The flat line is the background — a board 1.17 m away. Each dip is a person crossing the beam; the red marks are the crossings the project counted. The pale band between the two dashed lines is the hysteresis. Four crossings walked, four counted, nothing rejected.*
 
-Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb).
+Hardware used: [Ultrasonic HC-SR04 USB](https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=03-sr04-counter-hardware).
 
 - **Sensor:** HC-SR04 ultrasonic
 - **What you get:** a counter that reports how many times something crossed the beam — and a clear idea of what such a counter can and cannot know.
@@ -38,6 +38,6 @@ Everything above boils down to three rules:
 
 ## The full write-up
 
-This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Count doorway crossings with an ultrasonic sensor](https://depz.ai/developers/sensors/example-projects/sr04-counter)**.
+This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Count doorway crossings with an ultrasonic sensor](https://depz.ai/developers/sensors/example-projects/sr04-counter?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=03-sr04-counter-article)**.
 
 The complete program: [`sr04_counter.py`](./sr04_counter.py).
