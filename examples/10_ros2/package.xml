@@ -6,7 +6,7 @@
   <description>Example projects for the DEPZ USB sensors on ROS 2: an ultrasonic ruler, an 8x8 depth map and a spirit level, each reading the topics of the depz_sensors node.</description>
   <maintainer email="support@depz.ai">DEPZ</maintainer>
   <license>MIT</license>
-  <url type="website">https://depz.ai/developers/sensors/example-projects</url>
+  <url type="website">https://depz.ai/developers/sensors/example-projects?utm_source=examples&amp;utm_medium=docs&amp;utm_campaign=sensor-sdk&amp;utm_content=10-ros2-example-projects</url>
   <url type="repository">https://github.com/depz-ai/depz-sensor-examples</url>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

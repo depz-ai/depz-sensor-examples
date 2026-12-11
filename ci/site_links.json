@@ -1,0 +1,347 @@
+{
+ "about": "Every human-clickable link to depz.ai in this repository, tagged (ci/check_site_links.py writes and checks it; direct page URLs, no redirects). utm_source: github (READMEs) or examples (code comments); utm_medium: readme or docs; utm_campaign: the product.",
+ "exempt": [
+  {
+   "urls": "https://depz\\.ai/examples/[A-Za-z0-9_.-]+\\.(webp|png|jpe?g|gif)",
+   "reason": "embedded images of the site (not links)"
+  }
+ ],
+ "links": [
+  {
+   "file": "README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "article"
+  },
+  {
+   "file": "README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=example-projects",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "example-projects"
+  },
+  {
+   "file": "README.md",
+   "url": "https://depz.ai/developers/sensors/sdk?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=docs",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "docs"
+  },
+  {
+   "file": "README.md",
+   "url": "https://depz.ai/developers/sensors/sdk?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=footer",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "footer"
+  },
+  {
+   "file": "README.md",
+   "url": "https://depz.ai/developers/sensors/sdk?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=intro",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "intro"
+  },
+  {
+   "file": "examples/01_sr04_ruler/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-ruler?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=01-sr04-ruler-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "01-sr04-ruler-article"
+  },
+  {
+   "file": "examples/01_sr04_ruler/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-ruler?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=01-sr04-ruler-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "01-sr04-ruler-page"
+  },
+  {
+   "file": "examples/01_sr04_ruler/README.md",
+   "url": "https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=01-sr04-ruler-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "01-sr04-ruler-hardware"
+  },
+  {
+   "file": "examples/02_sr04_parking/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-parking?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=02-sr04-parking-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "02-sr04-parking-article"
+  },
+  {
+   "file": "examples/02_sr04_parking/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-parking?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=02-sr04-parking-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "02-sr04-parking-page"
+  },
+  {
+   "file": "examples/02_sr04_parking/README.md",
+   "url": "https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=02-sr04-parking-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "02-sr04-parking-hardware"
+  },
+  {
+   "file": "examples/03_sr04_counter/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-counter?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=03-sr04-counter-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "03-sr04-counter-article"
+  },
+  {
+   "file": "examples/03_sr04_counter/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-counter?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=03-sr04-counter-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "03-sr04-counter-page"
+  },
+  {
+   "file": "examples/03_sr04_counter/README.md",
+   "url": "https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=03-sr04-counter-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "03-sr04-counter-hardware"
+  },
+  {
+   "file": "examples/04_tof_depth_map/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/tof-depth-map?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=04-tof-depth-map-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "04-tof-depth-map-article"
+  },
+  {
+   "file": "examples/04_tof_depth_map/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/tof-depth-map?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=04-tof-depth-map-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "04-tof-depth-map-page"
+  },
+  {
+   "file": "examples/04_tof_depth_map/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=04-tof-depth-map-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "04-tof-depth-map-hardware"
+  },
+  {
+   "file": "examples/04_tof_depth_map/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=04-tof-depth-map-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "04-tof-depth-map-hardware"
+  },
+  {
+   "file": "examples/05_tof_direction/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/sr04-counter?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-sr04-counter",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "05-tof-direction-sr04-counter"
+  },
+  {
+   "file": "examples/05_tof_direction/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/tof-direction?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "05-tof-direction-article"
+  },
+  {
+   "file": "examples/05_tof_direction/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/tof-direction?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "05-tof-direction-page"
+  },
+  {
+   "file": "examples/05_tof_direction/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "05-tof-direction-hardware"
+  },
+  {
+   "file": "examples/05_tof_direction/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "05-tof-direction-hardware"
+  },
+  {
+   "file": "examples/06_imu_level/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/imu-level?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=06-imu-level-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "06-imu-level-article"
+  },
+  {
+   "file": "examples/06_imu_level/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/imu-level?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=06-imu-level-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "06-imu-level-page"
+  },
+  {
+   "file": "examples/06_imu_level/README.md",
+   "url": "https://depz.ai/product/imu-sensor-bno086-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=06-imu-level-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "06-imu-level-hardware"
+  },
+  {
+   "file": "examples/07_imu_orientation/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/imu-orientation?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=07-imu-orientation-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "07-imu-orientation-article"
+  },
+  {
+   "file": "examples/07_imu_orientation/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/imu-orientation?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=07-imu-orientation-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "07-imu-orientation-page"
+  },
+  {
+   "file": "examples/07_imu_orientation/README.md",
+   "url": "https://depz.ai/product/imu-sensor-bno086-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=07-imu-orientation-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "07-imu-orientation-hardware"
+  },
+  {
+   "file": "examples/08_imu_pedometer/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/imu-pedometer?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=08-imu-pedometer-article",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "08-imu-pedometer-article"
+  },
+  {
+   "file": "examples/08_imu_pedometer/README.md",
+   "url": "https://depz.ai/developers/sensors/example-projects/imu-pedometer?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=08-imu-pedometer-page",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "08-imu-pedometer-page"
+  },
+  {
+   "file": "examples/08_imu_pedometer/README.md",
+   "url": "https://depz.ai/product/imu-sensor-bno086-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=08-imu-pedometer-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "08-imu-pedometer-hardware"
+  },
+  {
+   "file": "examples/09_tof_android/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l5cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "09-tof-android-hardware"
+  },
+  {
+   "file": "examples/09_tof_android/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l7ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "09-tof-android-hardware"
+  },
+  {
+   "file": "examples/09_tof_android/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "09-tof-android-hardware"
+  },
+  {
+   "file": "examples/09_tof_android/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=09-tof-android-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "09-tof-android-hardware"
+  },
+  {
+   "file": "examples/09_tof_android/README.md",
+   "url": "https://sensor-viewer.depz.ai/?utm_source=github&utm_medium=readme&utm_campaign=sensor-viewer&utm_content=09-tof-android-viewer",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-viewer",
+   "utm_content": "09-tof-android-viewer"
+  },
+  {
+   "file": "examples/10_ros2/README.md",
+   "url": "https://depz.ai/product/imu-sensor-bno086-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "10-ros2-hardware"
+  },
+  {
+   "file": "examples/10_ros2/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "10-ros2-hardware"
+  },
+  {
+   "file": "examples/10_ros2/README.md",
+   "url": "https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "10-ros2-hardware"
+  },
+  {
+   "file": "examples/10_ros2/README.md",
+   "url": "https://depz.ai/product/ultrasonic-sensor-hc-sr04-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=10-ros2-hardware",
+   "utm_source": "github",
+   "utm_medium": "readme",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "10-ros2-hardware"
+  },
+  {
+   "file": "examples/10_ros2/package.xml",
+   "url": "https://depz.ai/developers/sensors/example-projects?utm_source=examples&utm_medium=docs&utm_campaign=sensor-sdk&utm_content=10-ros2-example-projects",
+   "utm_source": "examples",
+   "utm_medium": "docs",
+   "utm_campaign": "sensor-sdk",
+   "utm_content": "10-ros2-example-projects"
+  }
+ ]
+}

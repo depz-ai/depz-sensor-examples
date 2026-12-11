@@ -1,19 +1,19 @@
 # Detect direction of movement with a single ToF sensor (VL53L8CH / VL53L8CX)
 
 > **Full article — the physics, the measured numbers, interactive demos:**
-> https://depz.ai/developers/sensors/example-projects/tof-direction
+> [depz.ai/developers/sensors/example-projects/tof-direction](https://depz.ai/developers/sensors/example-projects/tof-direction?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-page)
 
 IN/OUT counting through a doorway with one VL53L8CH or VL53L8CX: split the 8×8 field into two beams — zero false events across 232 empty frames.
 
 ![The app window: the two beams, the IN and OUT counters, and the recent events](https://depz.ai/examples/sensors-05-in-out.png)
 
-Hardware used: [ToF VL53L8CH USB](https://depz.ai/product/tof-sensor-vl53l8ch-usb) / [ToF VL53L8CX USB](https://depz.ai/product/tof-sensor-vl53l8cx-usb).
+Hardware used: [ToF VL53L8CH USB](https://depz.ai/product/tof-sensor-vl53l8ch-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-hardware) / [ToF VL53L8CX USB](https://depz.ai/product/tof-sensor-vl53l8cx-usb?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-hardware).
 
 **Sensor:** DEPZ ToF VL53L8CH / VL53L8CX USB · **Time:** 10 minutes
 
 The code is the same for the VL53L8CH and the VL53L8CX: everything this project uses is the 8×8 ranging matrix the two boards share, so it runs unchanged on either.
 
-[The crossings counter](https://depz.ai/developers/sensors/example-projects/sr04-counter) counted people through a doorway with one ultrasonic beam and ended with a limitation: one sensor counts **episodes of presence**, not crossings, and it cannot tell left from right. Its write-up says the fix needs two sensors side by side — whichever fires first tells you the direction.
+[The crossings counter](https://depz.ai/developers/sensors/example-projects/sr04-counter?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-sr04-counter) counted people through a doorway with one ultrasonic beam and ended with a limitation: one sensor counts **episodes of presence**, not crossings, and it cannot tell left from right. Its write-up says the fix needs two sensors side by side — whichever fires first tells you the direction.
 
 This project keeps that promise with one board. The 8×8 matrix is split into two **virtual beams** — the left four columns and the right four. Each beam is nothing more than the presence detector from the crossings counter, and the counter only remembers two things per crossing: which beam saw the person first and which saw them last.
 
@@ -133,6 +133,6 @@ def measure_background(dev, seconds: float) -> tuple[np.ndarray, int]:
 
 ## The full write-up
 
-This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Detect direction of movement with a single ToF sensor (VL53L8CH / VL53L8CX)](https://depz.ai/developers/sensors/example-projects/tof-direction)**.
+This README is only the launch pad. The physics, the measured numbers, every flag and the interactive demos are in the full article: **[Detect direction of movement with a single ToF sensor (VL53L8CH / VL53L8CX)](https://depz.ai/developers/sensors/example-projects/tof-direction?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=05-tof-direction-article)**.
 
 The complete program: [`tof_direction.py`](./tof_direction.py).

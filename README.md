@@ -1,6 +1,6 @@
 # DEPZ Sensor Examples — hands-on example projects for the DEPZ USB sensors
 
-Short, self-contained example projects for the [DEPZ](https://depz.ai?utm_source=github&utm_medium=docs&utm_campaign=sensor-examples&utm_content=readme) USB
+Short, self-contained example projects for the [DEPZ](https://depz.ai/developers/sensors/sdk?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=intro) USB
 sensor line: an ultrasonic rangefinder, a time-of-flight matrix and an IMU.
 One Python file per example project, ten minutes from plugging in to a working number —
 and in every example project a number you can check yourself, with a tape measure, a level
@@ -9,7 +9,7 @@ or your own feet.
 This is the sensor season of the series. The stereo-camera one lives in
 [depz-camera-examples](https://github.com/depz-ai/depz-camera-examples).
 
-**Web versions with interactive demos and the full write-ups:** https://depz.ai/r/gh-sensor-examples
+**Web versions with interactive demos and the full write-ups:** [depz.ai/developers/sensors/example-projects](https://depz.ai/developers/sensors/example-projects?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=article)
 
 **Status:** the ultrasonic and IMU example projects are finished; the ToF example projects are in
 progress. More ToF example projects may follow.
@@ -96,13 +96,13 @@ terminal has to support colour — every modern one does.
 
 - **The board shows up as `0483:df11 STM Device in DFU Mode`** — it has no
   firmware on it. See the flashing instructions in the
-  [SDK documentation](https://depz.ai/developers?utm_source=github&utm_medium=docs&utm_campaign=sensor-examples&utm_content=readme).
+  [SDK documentation](https://depz.ai/developers/sensors/sdk?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=docs).
 
 ## Documentation
 
-- SDK documentation and downloads: [https://depz.ai/developers](https://depz.ai/developers?utm_source=github&utm_medium=docs&utm_campaign=sensor-examples&utm_content=readme)
+- SDK documentation and downloads: [depz.ai/developers/sensors/sdk](https://depz.ai/developers/sensors/sdk?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=footer)
 - These examples on the website:
-  [https://depz.ai/developers/sensors/example-projects](https://depz.ai/developers/sensors/example-projects?utm_source=github&utm_medium=docs&utm_campaign=sensor-examples&utm_content=readme)
+  [depz.ai/developers/sensors/example-projects](https://depz.ai/developers/sensors/example-projects?utm_source=github&utm_medium=readme&utm_campaign=sensor-sdk&utm_content=example-projects)
 
 ## Licence
 
